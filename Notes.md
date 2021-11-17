@@ -1,0 +1,1 @@
+Her skrives diverse noter til ting som skal rettes eller fikses
