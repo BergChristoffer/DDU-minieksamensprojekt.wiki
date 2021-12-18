@@ -1,1 +1,3 @@
 Iteration 3 handlede om at lave den skærm som læren kan tilgå, hvor at der kan ses en samlet evaluering over, hvilken score eleverne havde og, hvor mange procent rigtige de havde. Denne iteration handlede om at bedst muligt kunne trække de rigtige information ud af databasen. Den gik en del hurtigere end forventet og der er derfor mere tid til at lave brugertest, som kan give os et svar på om der er nogle små ting som eventuelt skulle fikses.
+
+## [Video af iteration 3](https://drive.google.com/file/d/1NKnyuZBsvMqd-4Y9kyA0wS5BEF9X-In_/view?usp=sharing)
