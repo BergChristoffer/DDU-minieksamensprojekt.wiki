@@ -6,3 +6,4 @@
 
 ## Klassediagram v3
 [[https://github.com/BergChristoffer/DDU-minieksamensprojekt/blob/main/MEP/Github%20filer/Klasse%20diagram%203.png]]
+Der kan også ses et diagram der viser, hvordan databasen er struktureret og sat sammen
